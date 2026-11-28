@@ -140,6 +140,26 @@ public sealed class DnsRebindingTests
     }
 
     [Fact]
+    public async Task 接続時の拒否はDestinationで失敗し_再試行しない()
+    {
+        // 事前の検査（1 回目）は公開 IP。接続時（2 回目）に内部 IP へ変わる。
+        // 接続時の拒否は HttpClient が包み直すが、Transport（再試行する）ではなく Destination として届く。
+        // 再試行すれば解決が 3 回以上になるので、2 回で止まることを確かめる
+        using var listener = new LoopbackListener();
+        var resolver = new SequenceResolver(["203.0.113.10"], ["127.0.0.1"]);
+        using var fetcher = FeedFetcher.CreateDefault(
+            new FeedFetchOptions { MaxRetries = 3 }, DestinationPolicy.Default, resolver.ResolveAsync);
+
+        var exception = await Assert.ThrowsAsync<FeedFetchException>(
+            () => fetcher.FetchAsync(new Uri($"https://feed.test:{listener.Port}/feed"), NoAuth));
+        await SettleAsync();
+
+        Assert.Equal(FeedFetchErrorKind.Destination, exception.Kind);
+        Assert.Equal(2, resolver.Calls);
+        Assert.Equal(0, listener.Accepted);
+    }
+
+    [Fact]
     public async Task 接続時の解決に許可内と内部が混ざっても_接続しない()
     {
         // 接続時の解決が「許可内の IP と、許可外の 127.0.0.1」を両方返す。1 つでも不許可なら全体を拒否する

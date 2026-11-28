@@ -281,6 +281,11 @@ public sealed class FeedFetcher : IDisposable
                 .ConfigureAwait(false);
             return await HandleAsync(response, url, validators, conditional, timeout.Token).ConfigureAwait(false);
         }
+        catch (HttpRequestException ex) when (ex.InnerException is FeedFetchException { Kind: FeedFetchErrorKind.Destination } rejected)
+        {
+            // 接続時の検査（ConnectGuardedAsync）の拒否は HttpClient が包み直す。何度やっても変わらないので再試行しない
+            throw rejected;
+        }
         catch (HttpRequestException)
         {
             throw new RetryableException(
