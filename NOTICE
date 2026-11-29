@@ -76,7 +76,7 @@ Microsoft.IdentityModel.Tokens 8.16.0 / MIT
 Microsoft.SqlServer.Server 1.0.0 / MIT
 MySqlConnector 3.0.0 / MIT
 Npgsql 11.0.0 / PostgreSQL
-SQLite 3.53.4 / パブリックドメイン（SQLite の本体。パッケージの LICENSE.txt は「SQLite is Public Domain」。https://sqlite.org/copyright.html）
+SQLite 3.53.4 / パブリックドメイン（SQLite 本体のネイティブビルド）
 SQLitePCLRaw.bundle_e_sqlite3 3.0.5 / Apache-2.0
 SQLitePCLRaw.config.e_sqlite3 3.0.5 / Apache-2.0
 SQLitePCLRaw.core 3.0.5 / Apache-2.0
