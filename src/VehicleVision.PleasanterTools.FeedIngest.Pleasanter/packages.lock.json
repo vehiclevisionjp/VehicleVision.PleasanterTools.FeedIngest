@@ -4,18 +4,18 @@
     "net10.0": {
       "VehicleVision.PleasanterTools.Core.Cli": {
         "type": "Direct",
-        "requested": "[0.3.0, )",
-        "resolved": "0.3.0",
-        "contentHash": "z+u/9ICFY7ktD+uf9QpNkm6dHt03Ibf7Cxxiu+VoPerzXzaK8EHx2t93hM6/nbZSWBD3E1OBY7EgNCuj/a0HvQ==",
+        "requested": "[0.4.0, )",
+        "resolved": "0.4.0",
+        "contentHash": "psKsImTaH1pqgFjsR0jMnsirvc0wMx+zXek0H8CI/fATzucRyTlMo9PgqdBOEfrpqdCyrAnYMaPWsfB8wGZYVA==",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Contracts": "0.3.0"
+          "VehicleVision.PleasanterTools.Core.Contracts": "0.4.0"
         }
       },
       "VehicleVision.PleasanterTools.Core.Contracts": {
         "type": "Direct",
-        "requested": "[0.3.0, )",
-        "resolved": "0.3.0",
-        "contentHash": "aT4Wcu5MLXPrjABgYxouG554A62lCNAtu90Xq67zXBEZW/fsUMuYY+X26I8LNiz/RGyIlkymp4aKihPLudHaIQ=="
+        "requested": "[0.4.0, )",
+        "resolved": "0.4.0",
+        "contentHash": "I2pp3TYtswV1oYEGpDDbfyZDVb3capYJq7NxHLruNqA5TXbykq3q4APxF8YDxuLyiTXGQZaPL0v+tqv24OU2eA=="
       },
       "VehicleVision.PleasanterTools.DotNetClient": {
         "type": "Direct",
