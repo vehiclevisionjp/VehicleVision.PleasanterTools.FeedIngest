@@ -90,9 +90,9 @@ System.Security.Cryptography.Pkcs 10.0.15 / MIT
 System.Security.Cryptography.ProtectedData 10.0.15 / MIT
 System.Threading.RateLimiting 10.0.15 / MIT
 System.ValueTuple 4.6.1 / MIT
-VehicleVision.PleasanterTools.Core.Cli 0.4.0 / AGPL-3.0-or-later または商用（自社）
-VehicleVision.PleasanterTools.Core.Contracts 0.4.0 / AGPL-3.0-or-later または商用（自社）
-VehicleVision.PleasanterTools.Core.Data 0.4.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Cli 0.6.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Contracts 0.6.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Data 0.6.0 / AGPL-3.0-or-later または商用（自社）
 VehicleVision.PleasanterTools.DotNetClient 0.5.0 / LGPL-3.0-or-later OR AGPL-3.0-or-later OR 商用（自社）
 
 VehicleVision.PleasanterTools.Core.Cli・Core.Contracts・Core.Data は、当社の共通部品 Core（CLI の共通部品・共通の名前と値・DB の基盤）で、AGPL-3.0-or-later と商用のデュアルライセンスです
@@ -100,7 +100,7 @@ VehicleVision.PleasanterTools.Core.Cli・Core.Contracts・Core.Data は、当社
 https://github.com/vehiclevisionjp/VehicleVision.PleasanterTools.Core
 Microsoft.Data.SqlClient.SNI.runtime（Windows 向けのネイティブ SNI）は Microsoft 独自の許諾で、
 条件は LICENSING.md の「例外: Microsoft.Data.SqlClient.SNI.runtime」の節と LICENSE-COMMERCIAL.md に記載しています。
-Core.Data 0.4.0 は 4 方言（SQL Server・PostgreSQL・MySQL・SQLite）のランナーと FluentMigrator.Runner.Core に依存し、IBM Db2・Firebird のドライバは伴いません。
+Core.Data 0.6.0 は 4 方言（SQL Server・PostgreSQL・MySQL・SQLite）のランナーと FluentMigrator.Runner.Core に依存し、IBM Db2・Firebird のドライバは伴いません。
 Core.Data の依存の版は、各 packages.lock.json に記録しています（上の表記は一次情報の nuspec による）。
 
 テスト用の直接・推移依存の全閉包（配布物に含まない。net10.0、参照日: 2026-11-01）:
@@ -109,7 +109,7 @@ Microsoft.CodeCoverage 18.12.0 / MIT
 Microsoft.NET.Test.Sdk 18.12.0 / MIT
 Microsoft.TestPlatform.ObjectModel 18.12.0 / MIT
 Microsoft.TestPlatform.TestHost 18.12.0 / MIT
-VehicleVision.PleasanterTools.Core.Cli.Testing 0.4.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Cli.Testing 0.6.0 / AGPL-3.0-or-later または商用（自社）
 xunit 2.9.3 / Apache-2.0
 xunit.abstractions 2.0.3 / Apache-2.0
 xunit.analyzers 1.18.0 / Apache-2.0

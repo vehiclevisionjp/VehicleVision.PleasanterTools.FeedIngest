@@ -390,8 +390,8 @@
       },
       "VehicleVision.PleasanterTools.Core.Data": {
         "type": "Transitive",
-        "resolved": "0.4.0",
-        "contentHash": "tBqSxb/GjgElN9llr+Wx6h1N7mMUTGrwLGadhHYms/5w52XpJQmS7XZA35uIQuaBb9jjAXKcZ8lz7BVSo4QlLw==",
+        "resolved": "0.6.0",
+        "contentHash": "co4/2fTi9jDTJRRbkFwgepjSN1aiRlLGwyYWglJT2dQmt+lJYLrnlIzxlE3F8a8wyetRD/KlG2pC5iDGZx+WZQ==",
         "dependencies": {
           "Dapper": "2.1.100",
           "FluentMigrator": "8.0.1",
@@ -453,7 +453,7 @@
       "vehiclevision.pleasantertools.feedingest.data": {
         "type": "Project",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Data": "[0.4.0, )",
+          "VehicleVision.PleasanterTools.Core.Data": "[0.6.0, )",
           "VehicleVision.PleasanterTools.FeedIngest.Core": "[0.1.0, )"
         }
       }
