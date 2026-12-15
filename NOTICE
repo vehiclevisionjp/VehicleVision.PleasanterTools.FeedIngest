@@ -51,7 +51,7 @@ FluentMigrator.Runner.MySql 8.0.1 / Apache-2.0
 FluentMigrator.Runner.Postgres 8.0.1 / Apache-2.0
 FluentMigrator.Runner.SQLite 8.0.1 / Apache-2.0
 FluentMigrator.Runner.SqlServer 8.0.1 / Apache-2.0
-Microsoft.Bcl.Cryptography 10.0.15 / MIT
+Microsoft.Bcl.Cryptography 10.0.16 / MIT（Microsoft.Data.SqlClient が推移的に伴う。脆弱性 GHSA-jhxf-6qff-p2jg の修正版へ固定している。Issue #148）
 Microsoft.Data.SqlClient 8.0.0 / MIT
 Microsoft.Data.SqlClient.Extensions.Abstractions 8.0.0 / MIT
 Microsoft.Data.SqlClient.Internal.Logging 8.0.0 / MIT
