@@ -29,9 +29,13 @@ public static class PleasanterEnvironment
                 $"Environment variable {PleasanterEnvironmentNames.BaseUrl} must be an HTTPS URL without credentials, query or fragment.");
         }
 
-        var apiKey = PleasanterApiKey.Resolve(environment)
-            ?? throw new UsageException(
+        // 空白だけの値も未設定として扱う（DotNetClient 0.6.0 以降は、空白だけの API キーを通信の時点で ArgumentException にするため、ここで止める）
+        var apiKey = PleasanterApiKey.Resolve(environment);
+        if (string.IsNullOrWhiteSpace(apiKey))
+        {
+            throw new UsageException(
                 $"Set {PleasanterEnvironmentNames.ApiKey} or {PleasanterEnvironmentNames.ApiKeyFile}.");
+        }
 
         return new PleasanterOptions
         {

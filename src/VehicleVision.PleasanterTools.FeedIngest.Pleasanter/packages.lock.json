@@ -19,11 +19,11 @@
       },
       "VehicleVision.PleasanterTools.DotNetClient": {
         "type": "Direct",
-        "requested": "[0.5.0, )",
-        "resolved": "0.5.0",
-        "contentHash": "w3QbsTR2ECoIXILhoO6vtsJLVyVbAb99Lhl0AcY8VCnHf+PpBEe5Oce2+npNIxPhUIgQULdiNg+yw9hvnjkHhg==",
+        "requested": "[0.7.0, )",
+        "resolved": "0.7.0",
+        "contentHash": "9B7c+rIhFI/MlvqBv1C8LwH0t5JwIAI14dG+eQVom6Ha2050hBnLxOwsbr5VwqixHOXDBj5tSIvklUtgmnUZSA==",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Contracts": "0.2.0"
+          "VehicleVision.PleasanterTools.Core.Contracts": "0.3.0"
         }
       },
       "vehiclevision.pleasantertools.feedingest.core": {

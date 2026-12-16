@@ -57,6 +57,20 @@ public sealed class PleasanterEnvironmentTests
     }
 
     [Theory]
+    [InlineData("")]
+    [InlineData("   ")]
+    public void checkは空か空白だけのAPIキーを拒否する(string apiKey)
+    {
+        var error = Assert.Throws<UsageException>(() => PleasanterEnvironment.FromEnvironment(name => name switch
+        {
+            "VVPT_PLEASANTER_BASE_URL" => "https://example.invalid",
+            "VVPT_PLEASANTER_API_KEY" => apiKey,
+            _ => null,
+        }));
+        Assert.Contains("VVPT_PLEASANTER_API_KEY", error.Message, StringComparison.Ordinal);
+    }
+
+    [Theory]
     [InlineData(null)]
     [InlineData("http://example.invalid")]
     [InlineData("https://user:do-not-log@example.invalid")]
