@@ -2,17 +2,11 @@
   "version": 1,
   "dependencies": {
     "net10.0": {
-      "Microsoft.Bcl.Cryptography": {
-        "type": "Direct",
-        "requested": "[10.0.16, )",
-        "resolved": "10.0.16",
-        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
-      },
       "VehicleVision.PleasanterTools.Core.Data": {
         "type": "Direct",
-        "requested": "[0.6.0, )",
-        "resolved": "0.6.0",
-        "contentHash": "co4/2fTi9jDTJRRbkFwgepjSN1aiRlLGwyYWglJT2dQmt+lJYLrnlIzxlE3F8a8wyetRD/KlG2pC5iDGZx+WZQ==",
+        "requested": "[0.6.1, )",
+        "resolved": "0.6.1",
+        "contentHash": "JO7jhEZLk23UBcLLNSZjEI2i/C/ajbnImqx20OYbIUi4iLKfuMuPAtS8B1HGfafHxu0xvv88LiuVnWrrEKYQQw==",
         "dependencies": {
           "Dapper": "2.1.100",
           "FluentMigrator": "8.0.1",
@@ -21,6 +15,7 @@
           "FluentMigrator.Runner.Postgres": "8.0.1",
           "FluentMigrator.Runner.SQLite": "8.0.1",
           "FluentMigrator.Runner.SqlServer": "8.0.1",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.Data.SqlClient": "8.0.0",
           "Microsoft.Data.Sqlite": "11.0.0",
           "Microsoft.Extensions.DependencyInjection": "11.0.0",
@@ -128,6 +123,11 @@
           "FluentMigrator.Runner.Core": "8.0.1",
           "Microsoft.Data.SqlClient": "6.0.1"
         }
+      },
+      "Microsoft.Bcl.Cryptography": {
+        "type": "Transitive",
+        "resolved": "10.0.16",
+        "contentHash": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA=="
       },
       "Microsoft.Data.SqlClient": {
         "type": "Transitive",
