@@ -6,6 +6,12 @@
     <!-- DB の基盤（接続・暗号化の設定・DbTime・マイグレーションと排他・SqlDialect の汎用部分）。Core のパッケージ。
          Core が持つ依存（Dapper・FluentMigrator・DB ドライバなど）は、ここで宣言し直さない（版のずれの原因になる） -->
     <PackageReference Include="VehicleVision.PleasanterTools.Core.Data" Version="0.6.0" />
+    <!-- 推移的な依存の固定（Issue #148）。Microsoft.Data.SqlClient 8.0.0 が
+         Microsoft.Bcl.Cryptography 10.0.15 を引き込み、GHSA-jhxf-6qff-p2jg（影響 10.0.0〜10.0.15、修正 10.0.16）に当たる。
+         TreatWarningsAsErrors で NU1903 がエラーになるため、修正版へ固定する。
+         Cli・テストの各プロジェクトへは、このプロジェクトの参照を通じて伝わる。
+         SqlClient 側が 10.0.16 以上を要求するようになったら、この固定は外してよい -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup>
     <!-- DB の基盤は Core.Data（NuGet）へ集約した。名前空間を暗黙に使えるようにする -->
