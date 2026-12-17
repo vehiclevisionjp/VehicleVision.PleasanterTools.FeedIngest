@@ -64,6 +64,9 @@ DotNetClient は LGPL-3.0-or-later・AGPL-3.0-or-later・商用ライセンス�
 - DotNetClient を単体で利用する場合と、VehicleVision.PleasanterTools 以外へ組み込む場合は、DotNetClient の条件によります
 <!-- license:end dotnetclient-terms -->
 
+<!-- license:begin sessionlink-terms=off -->
+<!-- license:end sessionlink-terms -->
+
 <!-- license:begin sni-terms=on -->
 ## 頒布先に守っていただく条件
 
