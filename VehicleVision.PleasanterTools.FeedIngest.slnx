@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VehicleVision.PleasanterTools.FeedIngest.Data/VehicleVision.PleasanterTools.FeedIngest.Data.csproj" />
+    <Project Path="src/VehicleVision.PleasanterTools.FeedIngest.Core/VehicleVision.PleasanterTools.FeedIngest.Core.csproj" />
+    <Project Path="src/VehicleVision.PleasanterTools.FeedIngest.Cli/VehicleVision.PleasanterTools.FeedIngest.Cli.csproj" />
+    <Project Path="src/VehicleVision.PleasanterTools.FeedIngest.Feeds/VehicleVision.PleasanterTools.FeedIngest.Feeds.csproj" />
+    <Project Path="src/VehicleVision.PleasanterTools.FeedIngest.Pleasanter/VehicleVision.PleasanterTools.FeedIngest.Pleasanter.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VehicleVision.PleasanterTools.FeedIngest.Core.Tests/VehicleVision.PleasanterTools.FeedIngest.Core.Tests.csproj" />
+    <Project Path="tests/VehicleVision.PleasanterTools.FeedIngest.Feeds.Tests/VehicleVision.PleasanterTools.FeedIngest.Feeds.Tests.csproj" />
+    <Project Path="tests/VehicleVision.PleasanterTools.FeedIngest.Cli.Tests/VehicleVision.PleasanterTools.FeedIngest.Cli.Tests.csproj" />
+    <Project Path="tests/VehicleVision.PleasanterTools.FeedIngest.Data.Tests/VehicleVision.PleasanterTools.FeedIngest.Data.Tests.csproj" />
+    <Project Path="tests/VehicleVision.PleasanterTools.FeedIngest.Pleasanter.Tests/VehicleVision.PleasanterTools.FeedIngest.Pleasanter.Tests.csproj" />
+  </Folder>
+</Solution>

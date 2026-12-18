@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\VehicleVision.PleasanterTools.FeedIngest.Core\VehicleVision.PleasanterTools.FeedIngest.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- DB の基盤（接続・暗号化の設定・DbTime・マイグレーションと排他・SqlDialect の汎用部分）。Core のパッケージ。
+         Core が持つ依存（Dapper・FluentMigrator・DB ドライバなど）は、ここで宣言し直さない（版のずれの原因になる） -->
+    <!-- Microsoft.Bcl.Cryptography の脆弱性（GHSA-jhxf-6qff-p2jg）の修正版 10.0.16 への固定は、
+         Core.Data 0.6.1 が持つため、ここでは固定しない（Issue #150。#148 の個別の固定を外した） -->
+    <PackageReference Include="VehicleVision.PleasanterTools.Core.Data" Version="0.8.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- DB の基盤は Core.Data（NuGet）へ集約した。名前空間を暗黙に使えるようにする -->
+    <Using Include="VehicleVision.PleasanterTools.Core.Data" />
+  </ItemGroup>
+</Project>

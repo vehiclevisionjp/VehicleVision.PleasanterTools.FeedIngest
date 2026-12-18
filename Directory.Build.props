@@ -1,7 +1,7 @@
 <Project>
   <!--
     ランタイム・言語は Pleasanter 本体に揃える（本体の global.json は SDK 10.0.100 / net10.0）。
-    Pleasanter 側は Nullable=disable だが、本ツールは新規実装で本体コードを取り込まないため enable とする。
+    Pleasanter 側は Nullable=disable だが、本ツールは新規実装で本体コードを組み込まないため enable とする。
   -->
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -22,13 +22,12 @@
     <VersionPrefix>0.1.0</VersionPrefix>
   </PropertyGroup>
 
-  <!--
-    既定は AGPL-3.0-or-later。商用公開で AGPL と商用のデュアルライセンスにする手順は
-    _documents/ライセンス.md を参照する。切り替えるときは PackageLicenseExpression を
-    PackageLicenseFile へ置き換える（NuGet は LicenseRef-* を含む式を受け付けない）。
-  -->
+  <!-- デュアルライセンス（AGPL-3.0-or-later OR 商用）。LICENSING.md と _documents/ライセンス.md を参照する。
+       NuGet の PackageLicenseExpression は LicenseRef-* を含む式を受け付けないため、式は持たない -->
   <PropertyGroup>
-    <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/vehiclevisionjp/VehicleVision.PleasanterTools.Template</RepositoryUrl>
+    <Company>PMC Co., Ltd. IT Solution Div.</Company>
+    <Authors>PMC Co., Ltd. IT Solution Div.</Authors>
+    <Copyright>Copyright (C) PMC Co., Ltd. IT Solution Div.</Copyright>
+    <RepositoryUrl>https://github.com/vehiclevisionjp/VehicleVision.PleasanterTools.FeedIngest</RepositoryUrl>
   </PropertyGroup>
 </Project>
