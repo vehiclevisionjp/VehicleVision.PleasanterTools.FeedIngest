@@ -4,9 +4,9 @@
     "net10.0": {
       "VehicleVision.PleasanterTools.Core.Data": {
         "type": "Direct",
-        "requested": "[0.6.1, )",
-        "resolved": "0.6.1",
-        "contentHash": "JO7jhEZLk23UBcLLNSZjEI2i/C/ajbnImqx20OYbIUi4iLKfuMuPAtS8B1HGfafHxu0xvv88LiuVnWrrEKYQQw==",
+        "requested": "[0.8.0, )",
+        "resolved": "0.8.0",
+        "contentHash": "zECkD9NvJMBXjKwQTvV3sJh5F7KVF6+3lEkxjf2JNYzMuyTAKLCV9oP3QzySCbF/H99NfoqQiQSfYDVtxwtFWQ==",
         "dependencies": {
           "Dapper": "2.1.100",
           "FluentMigrator": "8.0.1",

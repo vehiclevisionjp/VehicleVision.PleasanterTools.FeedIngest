@@ -4,18 +4,18 @@
     "net10.0": {
       "VehicleVision.PleasanterTools.Core.Cli": {
         "type": "Direct",
-        "requested": "[0.6.1, )",
-        "resolved": "0.6.1",
-        "contentHash": "yQE3hXtLcOSABvKic0nrIZGnPAbZfGmjPjqu8CqeOW7kx1pmbgUA0RvxPW4jnDyud+ennWWXo3RsejDOJ2Yk3w==",
+        "requested": "[0.8.0, )",
+        "resolved": "0.8.0",
+        "contentHash": "k8J11W+8zjygB1yjsxIRjXRXr5brK1fEX8+iEZFMam61dm8Ww3Ye4YIR9npkf9oauuHCPIrz8OdKKRdp/vSx3Q==",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Contracts": "0.6.1"
+          "VehicleVision.PleasanterTools.Core.Contracts": "0.8.0"
         }
       },
       "VehicleVision.PleasanterTools.Core.Contracts": {
         "type": "Direct",
-        "requested": "[0.6.1, )",
-        "resolved": "0.6.1",
-        "contentHash": "qmfH2SIU5VNurxDWuNlThJ4R1Z/3UkYr5StTYChH8IYM13FhzUqM7jlVD/+fVJnEFaDg8QlFrb1Ca+4tPtf8hw=="
+        "requested": "[0.8.0, )",
+        "resolved": "0.8.0",
+        "contentHash": "OVTm9oNOfLve48U/oDgXZIUVTUvaVPPZY1MWuawN5H36DO4OYYRthUiyOArV3S/VUOFNSOKxhQI6azXvNODWpw=="
       },
       "Dapper": {
         "type": "Transitive",
@@ -354,8 +354,8 @@
       },
       "VehicleVision.PleasanterTools.Core.Data": {
         "type": "Transitive",
-        "resolved": "0.6.1",
-        "contentHash": "JO7jhEZLk23UBcLLNSZjEI2i/C/ajbnImqx20OYbIUi4iLKfuMuPAtS8B1HGfafHxu0xvv88LiuVnWrrEKYQQw==",
+        "resolved": "0.8.0",
+        "contentHash": "zECkD9NvJMBXjKwQTvV3sJh5F7KVF6+3lEkxjf2JNYzMuyTAKLCV9oP3QzySCbF/H99NfoqQiQSfYDVtxwtFWQ==",
         "dependencies": {
           "Dapper": "2.1.100",
           "FluentMigrator": "8.0.1",
@@ -386,7 +386,7 @@
       "vehiclevision.pleasantertools.feedingest.data": {
         "type": "Project",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Data": "[0.6.1, )",
+          "VehicleVision.PleasanterTools.Core.Data": "[0.8.0, )",
           "VehicleVision.PleasanterTools.FeedIngest.Core": "[0.1.0, )"
         }
       },
@@ -399,8 +399,8 @@
       "vehiclevision.pleasantertools.feedingest.pleasanter": {
         "type": "Project",
         "dependencies": {
-          "VehicleVision.PleasanterTools.Core.Cli": "[0.6.1, )",
-          "VehicleVision.PleasanterTools.Core.Contracts": "[0.6.1, )",
+          "VehicleVision.PleasanterTools.Core.Cli": "[0.8.0, )",
+          "VehicleVision.PleasanterTools.Core.Contracts": "[0.8.0, )",
           "VehicleVision.PleasanterTools.DotNetClient": "[0.7.0, )",
           "VehicleVision.PleasanterTools.FeedIngest.Core": "[0.1.0, )"
         }
