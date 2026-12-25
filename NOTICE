@@ -23,7 +23,7 @@ https://github.com/Implem/Implem.Pleasanter
 https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
 
 Pleasanter Web API クライアント（Pleasanter プロジェクトが NuGet で参照し、CLI の配布物にも含まれる）:
-VehicleVision.PleasanterTools.DotNetClient 0.7.0 — LGPL-3.0-or-later OR AGPL-3.0-or-later OR 商用（LicenseRef-PMC-Commercial）の 3 層（自社）
+VehicleVision.PleasanterTools.DotNetClient 0.7.1 — LGPL-3.0-or-later OR AGPL-3.0-or-later OR 商用（LicenseRef-PMC-Commercial）の 3 層（自社）
 https://github.com/vehiclevisionjp/VehicleVision.PleasanterTools.DotNetClient
 NuGet では PackageLicenseFile で LICENSING.md を表示する（SPDX の式は持たない）。推移的依存は VehicleVision.PleasanterTools.Core.Contracts（DotNetClient 0.7.0 は 0.3.0 以上を要求し、本リポジトリでは Core と同じ 0.8.0 に解決される。packages.lock.json）。
 本リポジトリ（AGPL ＋ 商用のデュアル）の A（AGPL）では DotNetClient も AGPL で、B（商用）では組み込まれた DotNetClient を商用ライセンスに含める。
@@ -90,10 +90,10 @@ System.Security.Cryptography.Pkcs 10.0.15 / MIT
 System.Security.Cryptography.ProtectedData 10.0.15 / MIT
 System.Threading.RateLimiting 10.0.15 / MIT
 System.ValueTuple 4.6.1 / MIT
-VehicleVision.PleasanterTools.Core.Cli 0.8.0 / AGPL-3.0-or-later または商用（自社）
-VehicleVision.PleasanterTools.Core.Contracts 0.8.0 / AGPL-3.0-or-later または商用（自社）
-VehicleVision.PleasanterTools.Core.Data 0.8.0 / AGPL-3.0-or-later または商用（自社）
-VehicleVision.PleasanterTools.DotNetClient 0.7.0 / LGPL-3.0-or-later OR AGPL-3.0-or-later OR 商用（自社）
+VehicleVision.PleasanterTools.Core.Cli 0.9.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Contracts 0.9.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Data 0.9.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.DotNetClient 0.7.1 / LGPL-3.0-or-later OR AGPL-3.0-or-later OR 商用（自社）
 
 VehicleVision.PleasanterTools.Core.Cli・Core.Contracts・Core.Data は、当社の共通部品 Core（CLI の共通部品・共通の名前と値・DB の基盤）で、AGPL-3.0-or-later と商用のデュアルライセンスです
 （寛容ライセンスの例外。LICENSING.md の「例外: 当社の共通部品 Core」の節と、LICENSE-COMMERCIAL.md を参照）。
@@ -109,7 +109,7 @@ Microsoft.CodeCoverage 18.12.0 / MIT
 Microsoft.NET.Test.Sdk 18.12.0 / MIT
 Microsoft.TestPlatform.ObjectModel 18.12.0 / MIT
 Microsoft.TestPlatform.TestHost 18.12.0 / MIT
-VehicleVision.PleasanterTools.Core.Cli.Testing 0.8.0 / AGPL-3.0-or-later または商用（自社）
+VehicleVision.PleasanterTools.Core.Cli.Testing 0.9.0 / AGPL-3.0-or-later または商用（自社）
 xunit 2.9.3 / Apache-2.0
 xunit.abstractions 2.0.3 / Apache-2.0
 xunit.analyzers 1.18.0 / Apache-2.0
